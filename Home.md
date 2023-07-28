@@ -3,5 +3,5 @@ Welcome to the GG wiki!
 
 ## g
 
-* chapter 1
+* [3](https://github.com/peyotor/GG/wiki/1)
 * chapter 2
